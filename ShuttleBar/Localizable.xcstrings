@@ -1,0 +1,1990 @@
+{
+  "sourceLanguage": "it",
+  "strings": {
+    "%@ (copia)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (copy)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (copia)"
+          }
+        }
+      }
+    },
+    "%@ Nuovo tentativo a breve.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Retrying shortly."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Nuovo tentativo a breve."
+          }
+        }
+      }
+    },
+    "%@ Riprovo tra %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Retrying in %@."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Riprovo tra %@."
+          }
+        }
+      }
+    },
+    "%lld di %lld tunnel connessi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld of %lld tunnels connected"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld di %lld tunnel connessi"
+          }
+        }
+      }
+    },
+    "%lld tunnel connessi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld tunnels connected"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld tunnel connessi"
+          }
+        }
+      }
+    },
+    "1 tunnel connesso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 tunnel connected"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 tunnel connesso"
+          }
+        }
+      }
+    },
+    "Accesso SSH rifiutato: controlla utente, chiave o password.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH access denied: check the user, key or password."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accesso SSH rifiutato: controlla utente, chiave o password."
+          }
+        }
+      }
+    },
+    "Aggiungi connessione…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Connection…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi connessione…"
+          }
+        }
+      }
+    },
+    "All'avvio ShuttleBar riattiva i tunnel che erano accesi quando è stata chiusa.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At launch, ShuttleBar turns back on the tunnels that were active when it was quit."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All'avvio ShuttleBar riattiva i tunnel che erano accesi quando è stata chiusa."
+          }
+        }
+      }
+    },
+    "Applica e riconnetti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apply and Reconnect"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applica e riconnetti"
+          }
+        }
+      }
+    },
+    "Apri ShuttleBar al login": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open ShuttleBar at login"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri ShuttleBar al login"
+          }
+        }
+      }
+    },
+    "Arresto richiesto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop requested"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arresto richiesto"
+          }
+        }
+      }
+    },
+    "Attivo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attivo"
+          }
+        }
+      }
+    },
+    "Autenticazione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Authentication"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autenticazione"
+          }
+        }
+      }
+    },
+    "Autore:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Author:"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autore:"
+          }
+        }
+      }
+    },
+    "Avanzate": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Advanced"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avanzate"
+          }
+        }
+      }
+    },
+    "Avvio": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Startup"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avvio"
+          }
+        }
+      }
+    },
+    "Avvisa quando un tunnel cade, si riconnette o non riesce a connettersi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notify when a tunnel drops, reconnects or fails to connect"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avvisa quando un tunnel cade, si riconnette o non riesce a connettersi"
+          }
+        }
+      }
+    },
+    "Basato su:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Based on:"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Basato su:"
+          }
+        }
+      }
+    },
+    "Chiave / agent": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Key / agent"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chiave / agent"
+          }
+        }
+      }
+    },
+    "Collega il Mac a una o più reti remote tramite sshuttle,\ndirettamente dalla barra di stato.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect your Mac to one or more remote networks with sshuttle,\nright from the menu bar."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collega il Mac a una o più reti remote tramite sshuttle,\ndirettamente dalla barra di stato."
+          }
+        }
+      }
+    },
+    "Comando": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Command"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comando"
+          }
+        }
+      }
+    },
+    "Configura permesso…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set Up Permission…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configura permesso…"
+          }
+        }
+      }
+    },
+    "Configurazione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuration"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configurazione"
+          }
+        }
+      }
+    },
+    "Configura…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Set Up…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configura…"
+          }
+        }
+      }
+    },
+    "Connessione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connessione"
+          }
+        }
+      }
+    },
+    "Connessione in corso…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connessione in corso…"
+          }
+        }
+      }
+    },
+    "Connessione interrotta.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection interrupted."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connessione interrotta."
+          }
+        }
+      }
+    },
+    "Connessione persa: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection lost: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connessione persa: %@"
+          }
+        }
+      }
+    },
+    "Connessione rifiutata dal server.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection refused by the server."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connessione rifiutata dal server."
+          }
+        }
+      }
+    },
+    "Connessioni": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connections"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connessioni"
+          }
+        }
+      }
+    },
+    "Connessioni ShuttleBar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar Connections"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connessioni ShuttleBar"
+          }
+        }
+      }
+    },
+    "Connessioni…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connections…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connessioni…"
+          }
+        }
+      }
+    },
+    "Connesso da %@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected for %@ · %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connesso da %@ · %@"
+          }
+        }
+      }
+    },
+    "Copia registro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Log"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia registro"
+          }
+        }
+      }
+    },
+    "Disconnetti tutto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disconnect All"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disconnetti tutto"
+          }
+        }
+      }
+    },
+    "Duplica": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicate"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplica"
+          }
+        }
+      }
+    },
+    "Elimina": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina"
+          }
+        }
+      }
+    },
+    "Elimina la connessione selezionata": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete the selected connection"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina la connessione selezionata"
+          }
+        }
+      }
+    },
+    "Esci da ShuttleBar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit ShuttleBar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esci da ShuttleBar"
+          }
+        }
+      }
+    },
+    "Esempi: 10.0.0.0/8, 192.168.10.0/24. Con 0/0 passa nel tunnel tutto il traffico.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Examples: 10.0.0.0/8, 192.168.10.0/24. With 0/0 all traffic goes through the tunnel."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esempi: 10.0.0.0/8, 192.168.10.0/24. Con 0/0 passa nel tunnel tutto il traffico."
+          }
+        }
+      }
+    },
+    "Il registro è vuoto: comparirà qui l'output di sshuttle.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The log is empty: sshuttle's output will appear here."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il registro è vuoto: comparirà qui l'output di sshuttle."
+          }
+        }
+      }
+    },
+    "Impossibile avviare sshuttle: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t start sshuttle: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile avviare sshuttle: %@"
+          }
+        }
+      }
+    },
+    "Impossibile connettere %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t connect %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile connettere %@"
+          }
+        }
+      }
+    },
+    "Impossibile verificare il permesso (sshuttle non trovato?).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t check the permission (sshuttle not found?)."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile verificare il permesso (sshuttle non trovato?)."
+          }
+        }
+      }
+    },
+    "Impostazioni generali": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General Settings"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni generali"
+          }
+        }
+      }
+    },
+    "Impostazioni…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni…"
+          }
+        }
+      }
+    },
+    "Indica almeno una rete da instradare oppure attiva le reti automatiche.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter at least one network to route, or turn on automatic networks."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indica almeno una rete da instradare oppure attiva le reti automatiche."
+          }
+        }
+      }
+    },
+    "Indica il server SSH.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the SSH server."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Indica il server SSH."
+          }
+        }
+      }
+    },
+    "Informazioni su ShuttleBar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About ShuttleBar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informazioni su ShuttleBar"
+          }
+        }
+      }
+    },
+    "Inoltra anche il DNS (--dns)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Also forward DNS (--dns)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inoltra anche il DNS (--dns)"
+          }
+        }
+      }
+    },
+    "Installa sshuttle dal Terminale con:  brew install sshuttle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install sshuttle from Terminal with:  brew install sshuttle"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installa sshuttle dal Terminale con:  brew install sshuttle"
+          }
+        }
+      }
+    },
+    "La chiave del server è cambiata: verifica ~/.ssh/known_hosts.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The server key has changed: check ~/.ssh/known_hosts."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La chiave del server è cambiata: verifica ~/.ssh/known_hosts."
+          }
+        }
+      }
+    },
+    "La password viene passata a ssh senza mai comparire sulla riga di comando.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The password is handed to ssh without ever appearing on the command line."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La password viene passata a ssh senza mai comparire sulla riga di comando."
+          }
+        }
+      }
+    },
+    "La regola viene installata in %@ e permette di avviare sshuttle come amministratore senza password. Come avverte sshuttle stesso, questo equivale di fatto a concedere al tuo utente i privilegi di amministratore: usala solo su un Mac personale.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The rule is installed in %@ and lets sshuttle run as administrator without a password. As sshuttle itself warns, this effectively grants your user administrator privileges: use it only on a personal Mac."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La regola viene installata in %@ e permette di avviare sshuttle come amministratore senza password. Come avverte sshuttle stesso, questo equivale di fatto a concedere al tuo utente i privilegi di amministratore: usala solo su un Mac personale."
+          }
+        }
+      }
+    },
+    "Licenza:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "License:"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenza:"
+          }
+        }
+      }
+    },
+    "Metodo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Method"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metodo"
+          }
+        }
+      }
+    },
+    "Modifica la connessione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit the connection"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifica la connessione"
+          }
+        }
+      }
+    },
+    "Nessun tunnel attivo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No active tunnels"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun tunnel attivo"
+          }
+        }
+      }
+    },
+    "Nessuna connessione configurata": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No connections set up"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna connessione configurata"
+          }
+        }
+      }
+    },
+    "Nome": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome"
+          }
+        }
+      }
+    },
+    "Non trovato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not found"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non trovato"
+          }
+        }
+      }
+    },
+    "Notifiche": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifiche"
+          }
+        }
+      }
+    },
+    "Nuova connessione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Connection"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nuova connessione"
+          }
+        }
+      }
+    },
+    "Operazione annullata.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operation cancelled."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operazione annullata."
+          }
+        }
+      }
+    },
+    "Opzioni di sshuttle non valide: controlla la configurazione.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid sshuttle options: check the configuration."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opzioni di sshuttle non valide: controlla la configurazione."
+          }
+        }
+      }
+    },
+    "Opzioni ssh": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ssh options"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opzioni ssh"
+          }
+        }
+      }
+    },
+    "Opzioni sshuttle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle options"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opzioni sshuttle"
+          }
+        }
+      }
+    },
+    "Password": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Password"
+          }
+        }
+      }
+    },
+    "Percorso personalizzato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom path"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Percorso personalizzato"
+          }
+        }
+      }
+    },
+    "Permessi di amministratore": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Administrator Permission"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permessi di amministratore"
+          }
+        }
+      }
+    },
+    "Permessi di amministratore non configurati per sshuttle.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Administrator permission is not set up for sshuttle."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permessi di amministratore non configurati per sshuttle."
+          }
+        }
+      }
+    },
+    "Permesso configurato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permission set up"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permesso configurato"
+          }
+        }
+      }
+    },
+    "Permesso da rinnovare": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permission needs renewing"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permesso da rinnovare"
+          }
+        }
+      }
+    },
+    "Permesso non configurato": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permission not set up"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permesso non configurato"
+          }
+        }
+      }
+    },
+    "Più tunnel attivi inoltrano il DNS: solo uno può gestirlo davvero.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Several active tunnels forward DNS: only one of them can actually handle it."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Più tunnel attivi inoltrano il DNS: solo uno può gestirlo davvero."
+          }
+        }
+      }
+    },
+    "Programma": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Program"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Programma"
+          }
+        }
+      }
+    },
+    "Registro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Log"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro"
+          }
+        }
+      }
+    },
+    "Reti": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Networks"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reti"
+          }
+        }
+      }
+    },
+    "Reti da escludere (una per riga, facoltativo)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Networks to exclude (one per line, optional)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reti da escludere (una per riga, facoltativo)"
+          }
+        }
+      }
+    },
+    "Reti da instradare nel tunnel (una per riga)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Networks to route through the tunnel (one per line)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reti da instradare nel tunnel (una per riga)"
+          }
+        }
+      }
+    },
+    "Riconnesso: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnected: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riconnesso: %@"
+          }
+        }
+      }
+    },
+    "Riconnetti automaticamente se la connessione cade": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconnect automatically if the connection drops"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riconnetti automaticamente se la connessione cade"
+          }
+        }
+      }
+    },
+    "Rileva automaticamente le reti del server (--auto-nets)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detect the server's networks automatically (--auto-nets)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rileva automaticamente le reti del server (--auto-nets)"
+          }
+        }
+      }
+    },
+    "Rimuovi permesso…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove Permission…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimuovi permesso…"
+          }
+        }
+      }
+    },
+    "Rinnova permesso…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renew Permission…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rinnova permesso…"
+          }
+        }
+      }
+    },
+    "Riprova": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retry"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riprova"
+          }
+        }
+      }
+    },
+    "Salvata nel Portachiavi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved in the Keychain"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvata nel Portachiavi"
+          }
+        }
+      }
+    },
+    "Scegli un host da ~/.ssh/config": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a host from ~/.ssh/config"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli un host da ~/.ssh/config"
+          }
+        }
+      }
+    },
+    "Seleziona o crea una connessione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select or create a connection"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleziona o crea una connessione"
+          }
+        }
+      }
+    },
+    "Server SSH": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH server"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server SSH"
+          }
+        }
+      }
+    },
+    "Server non raggiungibile (nome non risolto).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server unreachable (name not resolved)."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server non raggiungibile (nome non risolto)."
+          }
+        }
+      }
+    },
+    "Server non raggiungibile.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server unreachable."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Server non raggiungibile."
+          }
+        }
+      }
+    },
+    "ShuttleBar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar"
+          }
+        }
+      }
+    },
+    "ShuttleBar deve permettere a sshuttle di configurare il firewall di macOS.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar needs to allow sshuttle to configure the macOS firewall."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar deve permettere a sshuttle di configurare il firewall di macOS."
+          }
+        }
+      }
+    },
+    "ShuttleBar deve rimuovere il permesso di sshuttle.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar needs to remove sshuttle’s permission."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar deve rimuovere il permesso di sshuttle."
+          }
+        }
+      }
+    },
+    "ShuttleBar – connessione in corso": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar – connecting"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar – connessione in corso"
+          }
+        }
+      }
+    },
+    "ShuttleBar – errore di connessione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar – connection error"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar – errore di connessione"
+          }
+        }
+      }
+    },
+    "ShuttleBar – nessun tunnel attivo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar – no active tunnels"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar – nessun tunnel attivo"
+          }
+        }
+      }
+    },
+    "ShuttleBar – tunnel attivi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar – tunnels active"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar – tunnel attivi"
+          }
+        }
+      }
+    },
+    "Stato sconosciuto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown status"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stato sconosciuto"
+          }
+        }
+      }
+    },
+    "Sul server manca Python, necessario a sshuttle.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Python, required by sshuttle, is missing on the server."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sul server manca Python, necessario a sshuttle."
+          }
+        }
+      }
+    },
+    "Svuota": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Svuota"
+          }
+        }
+      }
+    },
+    "Usa le chiavi in ~/.ssh, ssh-agent e le impostazioni di ~/.ssh/config (anche ProxyJump). Nessuna domanda interattiva: se serve una password la connessione fallisce con un messaggio chiaro.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uses the keys in ~/.ssh, ssh-agent and the settings in ~/.ssh/config (ProxyJump too). No interactive prompts: if a password is needed, the connection fails with a clear message."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa le chiavi in ~/.ssh, ssh-agent e le impostazioni di ~/.ssh/config (anche ProxyJump). Nessuna domanda interattiva: se serve una password la connessione fallisce con un messaggio chiaro."
+          }
+        }
+      }
+    },
+    "Verifica di nuovo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Again"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verifica di nuovo"
+          }
+        }
+      }
+    },
+    "Versione %@ (%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@ (%@)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versione %@ (%@)"
+          }
+        }
+      }
+    },
+    "automatico (/opt/homebrew/bin, /usr/local/bin)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "automatic (/opt/homebrew/bin, /usr/local/bin)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "automatico (/opt/homebrew/bin, /usr/local/bin)"
+          }
+        }
+      }
+    },
+    "es. --no-latency-control": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e.g. --no-latency-control"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "es. --no-latency-control"
+          }
+        }
+      }
+    },
+    "es. -i ~/.ssh/lavoro -J bastione": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e.g. -i ~/.ssh/work -J bastion"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "es. -i ~/.ssh/lavoro -J bastione"
+          }
+        }
+      }
+    },
+    "es. Ufficio": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e.g. Office"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "es. Ufficio"
+          }
+        }
+      }
+    },
+    "nessuna rete": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "no networks"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nessuna rete"
+          }
+        }
+      }
+    },
+    "reti automatiche": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "automatic networks"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "reti automatiche"
+          }
+        }
+      }
+    },
+    "sshuttle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle"
+          }
+        }
+      }
+    },
+    "sshuttle deve modificare il firewall di macOS (pf). Configura il permesso una volta: ti verrà chiesta la password di amministratore.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle needs to change the macOS firewall (pf). Set up the permission once: you’ll be asked for an administrator password."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle deve modificare il firewall di macOS (pf). Configura il permesso una volta: ti verrà chiesta la password di amministratore."
+          }
+        }
+      }
+    },
+    "sshuttle ha bisogno di un permesso di amministratore per gestire il firewall.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle needs an administrator permission to manage the firewall."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle ha bisogno di un permesso di amministratore per gestire il firewall."
+          }
+        }
+      }
+    },
+    "sshuttle non ha generato la regola sudoers.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle didn’t generate the sudoers rule."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle non ha generato la regola sudoers."
+          }
+        }
+      }
+    },
+    "sshuttle non trovato.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle not found."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle non trovato."
+          }
+        }
+      }
+    },
+    "sshuttle non trovato. Installalo con: brew install sshuttle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle not found. Install it with: brew install sshuttle"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle non trovato. Installalo con: brew install sshuttle"
+          }
+        }
+      }
+    },
+    "sshuttle non è installato. Installalo dal Terminale con: brew install sshuttle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle isn’t installed. Install it from Terminal with: brew install sshuttle"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle non è installato. Installalo dal Terminale con: brew install sshuttle"
+          }
+        }
+      }
+    },
+    "sshuttle può modificare il firewall di macOS senza chiedere la password.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle can change the macOS firewall without asking for a password."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle può modificare il firewall di macOS senza chiedere la password."
+          }
+        }
+      }
+    },
+    "sshuttle terminato (codice %d)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle exited (code %d)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle terminato (codice %d)"
+          }
+        }
+      }
+    },
+    "sshuttle è stato aggiornato o spostato: la regola installata non vale più per questa versione.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle was updated or moved: the installed rule no longer applies to this version."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle è stato aggiornato o spostato: la regola installata non vale più per questa versione."
+          }
+        }
+      }
+    },
+    "sshuttle è stato aggiornato: il permesso di amministratore va rinnovato.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle was updated: the administrator permission needs renewing."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sshuttle è stato aggiornato: il permesso di amministratore va rinnovato."
+          }
+        }
+      }
+    },
+    "utente@server.it oppure alias di ~/.ssh/config": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "user@server.com or an alias from ~/.ssh/config"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "utente@server.it oppure alias di ~/.ssh/config"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}
