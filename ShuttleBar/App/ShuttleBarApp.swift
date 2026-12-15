@@ -19,6 +19,16 @@ struct ShuttleBarApp: App {
                 .frame(width: 520)
                 .padding(.vertical, 8)
         }
+        .commands {
+            // Menu ShuttleBar (visibile mentre è aperta una finestra): apre la nostra finestra Informazioni.
+            CommandGroup(replacing: .appInfo) {
+                Button("Informazioni su ShuttleBar") { WindowManager.shared.showAbout() }
+            }
+            CommandGroup(after: .appSettings) {
+                Button("Connessioni…") { WindowManager.shared.showConnections() }
+                    .keyboardShortcut("k", modifiers: [.command, .shift])
+            }
+        }
     }
 }
 
