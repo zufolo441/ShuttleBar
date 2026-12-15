@@ -11,6 +11,18 @@ your Mac stays connected to one or more remote networks over SSH, without a VPN.
 - sshuttle: `brew install sshuttle`
 - A reachable SSH server with Python installed (an sshuttle requirement)
 
+## Installation
+
+With Homebrew (sshuttle is installed too):
+
+```sh
+brew install --cask zufolo441/tap/shuttlebar
+```
+
+Or download the DMG or PKG from the [releases](https://github.com/zufolo441/ShuttleBar/releases).
+The app is not signed with a Developer ID: if macOS blocks it on first launch, go to
+**System Settings › Privacy & Security** and click **Open Anyway**.
+
 ## Getting started
 
 1. Open `ShuttleBar.xcodeproj` in Xcode and press ▶︎ (⌘R), or install the DMG/PKG.
