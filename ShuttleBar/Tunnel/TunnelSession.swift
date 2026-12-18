@@ -33,6 +33,8 @@ final class TunnelSession: ObservableObject, Identifiable {
 
     /// Chiamato a ogni cambio di stato (aggiorna icona e notifiche).
     var onStateChange: ((TunnelSession, State, State) -> Void)?
+    /// Dice se il Mac ha una rete (per spiegare le cadute dopo il risveglio o senza Wi-Fi).
+    var isNetworkAvailable: () -> Bool = { true }
 
     private var process: Process?
     private var profile: TunnelProfile?
@@ -41,6 +43,11 @@ final class TunnelSession: ObservableObject, Identifiable {
     private var attempt = 0
     private var retryTask: Task<Void, Never>?
     private var partialLine = ""
+    /// Righe prodotte dal tentativo in corso: l'errore si decide solo su queste,
+    /// non sui messaggi dei tentativi precedenti.
+    private var runLines: [String] = []
+    /// Il tentativo in corso è arrivato a collegarsi (quindi il firewall funzionava).
+    private var runConnected = false
     private static let maxLogLines = 500
     private static let backoff: [TimeInterval] = [3, 5, 10, 20, 30, 60]
 
@@ -124,6 +131,8 @@ final class TunnelSession: ObservableObject, Identifiable {
     private func launch() {
         guard let profile, let sshuttlePath else { return }
         partialLine = ""
+        runLines = []
+        runConnected = false
         lastFailure = nil
         setState(.starting)
 
@@ -182,7 +191,10 @@ final class TunnelSession: ObservableObject, Identifiable {
             let line = raw.trimmingCharacters(in: .whitespacesAndNewlines)
             guard !line.isEmpty else { continue }
             appendLog(line)
+            runLines.append(line)
+            if runLines.count > 200 { runLines.removeFirst(runLines.count - 200) }
             if line.contains("Connected to server") {
+                runConnected = true
                 attempt = 0
                 setState(.connected(since: Date()))
             }
@@ -210,7 +222,28 @@ final class TunnelSession: ObservableObject, Identifiable {
             setState(.stopped)
             return
         }
-        finishWithFailure(Self.classify(log.suffix(30)))
+        var failure = Self.classify(runLines.suffix(40), connected: runConnected)
+        if case .transient = failure, !isNetworkAvailable() {
+            failure = .transient(String(localized: "Rete non disponibile: riconnessione appena torna la rete."))
+        }
+        guard case .permissions = failure, let path = sshuttlePath else {
+            finishWithFailure(failure)
+            return
+        }
+        // Prima di fermarsi per "permessi", verifica che il permesso manchi davvero:
+        // se la regola sudoers funziona, è stata solo una caduta e si riprova.
+        Task { [weak self] in
+            let status = await Task.detached(priority: .userInitiated) {
+                SshuttleEnvironment.status(sshuttle: path)
+            }.value
+            guard let self, !self.stopRequested, self.process == nil else { return }
+            if status == .ready {
+                self.appendLog("— " + String(localized: "Il permesso di amministratore è valido: nuovo tentativo."))
+                self.finishWithFailure(.transient(String(localized: "Connessione interrotta.")))
+            } else {
+                self.finishWithFailure(.permissions)
+            }
+        }
     }
 
     private func finishWithFailure(_ failure: Failure) {
@@ -252,12 +285,16 @@ final class TunnelSession: ObservableObject, Identifiable {
     }
 
     /// Interpreta le ultime righe di log per capire perché sshuttle è uscito.
-    nonisolated static func classify(_ lines: ArraySlice<String>) -> Failure {
+    /// `connected`: il tentativo era arrivato a collegarsi, quindi il firewall (e il permesso) funzionava.
+    nonisolated static func classify(_ lines: ArraySlice<String>, connected: Bool = false) -> Failure {
         let text = lines.joined(separator: "\n")
         func has(_ s: String) -> Bool { text.localizedCaseInsensitiveContains(s) }
 
-        if has("a password is required") || has("a terminal is required") || has("sudo:")
-            || has("elevated privileges") || has("not allowed to execute") {
+        // Solo i messaggi che indicano davvero un permesso mancante: un semplice avviso di sudo
+        // (es. "sudo: unable to resolve host" senza rete) non lo è.
+        if !connected && (has("sudo: a password is required") || has("sudo: a terminal is required")
+            || has("is not allowed to execute") || has("with elevated privileges were failed")
+            || has("must have root privileges")) {
             return .permissions
         }
         if has("Permission denied (") || has("Too many authentication failures") {
@@ -278,8 +315,13 @@ final class TunnelSession: ObservableObject, Identifiable {
         if has("Connection refused") {
             return .transient(String(localized: "Connessione rifiutata dal server."))
         }
-        if has("timed out") || has("Network is unreachable") || has("No route to host") {
+        if has("timed out") || has("Network is unreachable") || has("No route to host") || has("Host is down")
+            || has("not responding") {
             return .transient(String(localized: "Server non raggiungibile."))
+        }
+        if has("Broken pipe") || has("Connection reset") || has("Connection closed")
+            || has("connection abort") || has("server died") {
+            return .transient(String(localized: "Connessione interrotta."))
         }
         return .transient(String(localized: "Connessione interrotta."))
     }

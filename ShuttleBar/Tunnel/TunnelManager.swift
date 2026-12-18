@@ -1,4 +1,5 @@
 import Foundation
+import AppKit
 import Network
 import UserNotifications
 
@@ -45,6 +46,13 @@ final class TunnelManager: ObservableObject {
             Task { @MainActor in self?.networkChanged(available: available) }
         }
         pathMonitor.start(queue: DispatchQueue(label: "ShuttleBar.network"))
+
+        // Al risveglio il collegamento è quasi sempre caduto: riprova appena la rete è pronta.
+        NSWorkspace.shared.notificationCenter.addObserver(
+            forName: NSWorkspace.didWakeNotification, object: nil, queue: .main
+        ) { [weak self] _ in
+            Task { @MainActor in self?.didWake() }
+        }
     }
 
     // MARK: - Sessioni
@@ -55,6 +63,7 @@ final class TunnelManager: ObservableObject {
         session.onStateChange = { [weak self] session, old, new in
             self?.sessionChanged(session, from: old, to: new)
         }
+        session.isNetworkAvailable = { [weak self] in self?.networkAvailable ?? true }
         sessions[id] = session
         return session
     }
@@ -204,6 +213,13 @@ final class TunnelManager: ObservableObject {
         // Attendi che la nuova rete sia stabile, poi riprova subito i tunnel in attesa.
         DispatchQueue.main.asyncAfter(deadline: .now() + 2) { [weak self] in
             guard let self else { return }
+            for session in self.sessions.values { session.retryNowIfWaiting() }
+        }
+    }
+
+    private func didWake() {
+        DispatchQueue.main.asyncAfter(deadline: .now() + 5) { [weak self] in
+            guard let self, self.networkAvailable else { return }
             for session in self.sessions.values { session.retryNowIfWaiting() }
         }
     }
