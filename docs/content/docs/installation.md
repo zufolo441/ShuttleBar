@@ -5,7 +5,7 @@ weight: 1
 
 ## Requirements
 
-- **macOS 15 Sequoia** or later, on Apple Silicon or Intel Macs.
+- **macOS 13 Ventura** or later, on Apple Silicon or Intel Macs.
 - **sshuttle**, installed with [Homebrew](https://brew.sh).
 - An **SSH server** on the remote network, with **Python** installed (sshuttle needs it on the server;
   almost every Linux, macOS and BSD server already has it). No administrator rights are needed on the server.

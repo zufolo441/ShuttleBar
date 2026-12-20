@@ -2,6 +2,9 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇮🇹 Italiano
 
+### 0.14.5 (20/12/2026) - Supporto per macOS 13 Ventura
+- Ora funziona su macOS 13 Ventura o successivo (prima richiedeva macOS 15 Sequoia)
+
 ### 0.13.4 (20/12/2026) - Guida utente
 - Nuova guida utente, in italiano e inglese, pubblicata su <https://zufolo441.github.io/ShuttleBar/it/>
   (sito Hugo + Hextra in `docs/`, pubblicato su GitHub Pages da una GitHub Action)

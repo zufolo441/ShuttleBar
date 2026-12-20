@@ -75,7 +75,7 @@ struct GeneralSettingsView: View {
 
             Section("Avvio") {
                 Toggle("Apri ShuttleBar al login", isOn: $launchAtLogin)
-                    .onChange(of: launchAtLogin) { updateLoginItem() }
+                    .onChange(of: launchAtLogin) { _ in updateLoginItem() }
                 if let loginItemError {
                     Text(loginItemError).font(.caption).foregroundStyle(.red)
                 }

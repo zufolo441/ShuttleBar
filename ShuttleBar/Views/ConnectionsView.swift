@@ -295,15 +295,15 @@ private struct ProfileEditor: View {
             password = Keychain.get(profile.passwordAccount) ?? ""
             DispatchQueue.main.async { loaded = true }
         }
-        .onChange(of: subnetsText) {
+        .onChange(of: subnetsText) { _ in
             guard loaded else { return }
             profile.subnets = Self.lines(subnetsText)
         }
-        .onChange(of: excludesText) {
+        .onChange(of: excludesText) { _ in
             guard loaded else { return }
             profile.excludes = Self.lines(excludesText)
         }
-        .onChange(of: password) {
+        .onChange(of: password) { _ in
             guard loaded else { return }
             Keychain.set(password, for: profile.passwordAccount)
         }
@@ -339,7 +339,7 @@ private struct LogView: View {
                     .padding(10)
                 }
                 .background(Color(nsColor: .textBackgroundColor))
-                .onChange(of: session.log.count) {
+                .onChange(of: session.log.count) { _ in
                     if let last = session.log.indices.last { proxy.scrollTo(last, anchor: .bottom) }
                 }
                 .onAppear {

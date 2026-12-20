@@ -9,7 +9,7 @@ your Mac stays connected to one or more remote networks over SSH, without a VPN.
 
 ## Requirements
 
-- macOS 15 or later
+- macOS 13 Ventura or later
 - sshuttle: `brew install sshuttle`
 - A reachable SSH server with Python installed (an sshuttle requirement)
 

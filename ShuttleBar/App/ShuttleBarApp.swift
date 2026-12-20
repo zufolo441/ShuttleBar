@@ -171,7 +171,7 @@ final class WindowManager: NSObject, NSWindowDelegate {
         // Mentre una finestra è aperta l'app compare nel Dock e in ⌘⇥.
         NSApp.setActivationPolicy(.regular)
         window.makeKeyAndOrderFront(nil)
-        NSApp.activate()
+        NSApp.activate(ignoringOtherApps: true)
     }
 
     func windowWillClose(_ notification: Notification) {
