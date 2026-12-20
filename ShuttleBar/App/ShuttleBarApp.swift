@@ -28,6 +28,10 @@ struct ShuttleBarApp: App {
                 Button("Connessioni…") { WindowManager.shared.showConnections() }
                     .keyboardShortcut("k", modifiers: [.command, .shift])
             }
+            CommandGroup(replacing: .help) {
+                Button("Guida di ShuttleBar") { NSWorkspace.shared.open(AppInfo.guideURL) }
+                    .keyboardShortcut("?", modifiers: .command)
+            }
         }
     }
 }

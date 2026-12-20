@@ -4,6 +4,11 @@ import SwiftUI
 enum AppInfo {
     static let author = "Francesco Consumi"
     static let licenseName = "MIT"
+    /// Guida utente online (sorgenti in docs/), nella lingua dell'interfaccia.
+    static var guideURL: URL {
+        let italian = Bundle.main.preferredLocalizations.first?.hasPrefix("it") ?? false
+        return URL(string: "https://zufolo441.github.io/ShuttleBar/\(italian ? "it/" : "")docs/")!
+    }
 
     private static func infoValue(_ key: String) -> String {
         Bundle.main.object(forInfoDictionaryKey: key) as? String ?? ""
@@ -56,6 +61,10 @@ struct AboutView: View {
                 GridRow {
                     Text("Basato su:").foregroundStyle(.secondary)
                     Link("sshuttle", destination: URL(string: "https://github.com/sshuttle/sshuttle")!)
+                }
+                GridRow {
+                    Text("Guida:").foregroundStyle(.secondary)
+                    Link("Guida utente di ShuttleBar", destination: AppInfo.guideURL)
                 }
             }
             .font(.callout)

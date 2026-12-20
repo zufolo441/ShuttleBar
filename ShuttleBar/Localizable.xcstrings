@@ -658,6 +658,54 @@
         }
       }
     },
+    "Guida di ShuttleBar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar Help"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guida di ShuttleBar"
+          }
+        }
+      }
+    },
+    "Guida utente di ShuttleBar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ShuttleBar User Guide"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guida utente di ShuttleBar"
+          }
+        }
+      }
+    },
+    "Guida:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guide:"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Guida:"
+          }
+        }
+      }
+    },
     "Il permesso di amministratore è valido: nuovo tentativo.": {
       "localizations": {
         "en": {

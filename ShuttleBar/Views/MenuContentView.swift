@@ -127,6 +127,10 @@ struct MenuContentView: View {
                     onAction()
                     WindowManager.shared.showAbout()
                 }
+                Button("Guida di ShuttleBar") {
+                    onAction()
+                    NSWorkspace.shared.open(AppInfo.guideURL)
+                }
                 Divider()
                 Button("Esci da ShuttleBar") { NSApp.terminate(nil) }
             } label: {
