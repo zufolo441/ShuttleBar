@@ -16,6 +16,7 @@ your Mac reaches them as if it were there, without setting up a VPN. All you nee
   {{< card link="reconnection" title="Startup, reconnection and notifications" icon="refresh" >}}
   {{< card link="troubleshooting" title="Log and troubleshooting" icon="clipboard-list" >}}
   {{< card link="faq" title="Questions and answers" icon="question-mark-circle" >}}
+  {{< card link="windows" title="ShuttleBar for Windows" icon="desktop-computer" >}}
 {{< /cards >}}
 
 ## In short

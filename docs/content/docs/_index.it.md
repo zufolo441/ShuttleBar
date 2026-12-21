@@ -16,6 +16,7 @@ il Mac le raggiunge come se fosse lì, senza configurare una VPN. Basta un accou
   {{< card link="reconnection" title="Avvio, riconnessione e notifiche" icon="refresh" >}}
   {{< card link="troubleshooting" title="Registro e problemi" icon="clipboard-list" >}}
   {{< card link="faq" title="Domande e risposte" icon="question-mark-circle" >}}
+  {{< card link="windows" title="ShuttleBar per Windows" icon="desktop-computer" >}}
 {{< /cards >}}
 
 ## In breve

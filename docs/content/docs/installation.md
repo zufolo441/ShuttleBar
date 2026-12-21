@@ -10,6 +10,10 @@ weight: 1
 - An **SSH server** on the remote network, with **Python** installed (sshuttle needs it on the server;
   almost every Linux, macOS and BSD server already has it). No administrator rights are needed on the server.
 
+{{< callout type="info" >}}
+On Windows? See [ShuttleBar for Windows](../windows/installation).
+{{< /callout >}}
+
 ## With Homebrew (recommended)
 
 ```sh

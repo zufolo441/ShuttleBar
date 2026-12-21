@@ -17,6 +17,7 @@ layout: hextra-home
 
 <div class="hx:mb-6">
 {{< hextra/hero-button text="Leggi la guida" link="docs" >}}
+{{< hextra/hero-button text="Anche per Windows" link="docs/windows" >}}
 </div>
 
 <div class="hx:mt-6"></div>
