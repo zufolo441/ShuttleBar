@@ -20,8 +20,8 @@ weight: 1
 
 ### Download
 
-Download [ShuttleBar-0.10.1-x64-setup.exe](https://github.com/zufolo441/ShuttleBar/releases/download/windows-v0.10.1/ShuttleBar-0.10.1-x64-setup.exe)
-(about 14 MB). Earlier versions and the SHA-256 checksum to verify the file are on the
+Download [ShuttleBar-0.10.1-x64-setup.exe](https://github.com/zufolo441/ShuttleBar/releases/download/windows-v0.11.2/ShuttleBar-0.11.2-x64-setup.exe)
+(about 15 MB). Earlier versions and the SHA-256 checksum to verify the file are on the
 [Releases](https://github.com/zufolo441/ShuttleBar/releases) page (the Windows ones start with "windows-").
 
 ### Run the installer
