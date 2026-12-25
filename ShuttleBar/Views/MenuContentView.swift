@@ -22,6 +22,9 @@ struct MenuContentView: View {
                             TunnelRow(profile: profile, session: manager.session(for: profile.id), onOpen: {
                                 onAction()
                                 WindowManager.shared.showConnections(select: profile.id)
+                            }, onOpenLog: {
+                                onAction()
+                                WindowManager.shared.showConnections(select: profile.id, log: true)
                             })
                         }
                     }
@@ -151,9 +154,18 @@ private struct TunnelRow: View {
     let profile: TunnelProfile
     @ObservedObject var session: TunnelSession
     let onOpen: () -> Void
+    let onOpenLog: () -> Void
 
     @EnvironmentObject private var manager: TunnelManager
     @State private var hovering = false
+
+    /// Il tunnel non è riuscito a connettersi (errore o in attesa di riprovare).
+    private var hasProblem: Bool {
+        switch session.state {
+        case .failed, .retrying: return true
+        default: return false
+        }
+    }
 
     var body: some View {
         HStack(spacing: 10) {
@@ -167,6 +179,13 @@ private struct TunnelRow: View {
                     .lineLimit(2)
             }
             Spacer(minLength: 6)
+            if hasProblem {
+                Button(action: onOpenLog) {
+                    Image(systemName: "doc.text.magnifyingglass")
+                }
+                .buttonStyle(.borderless)
+                .help("Mostra il registro")
+            }
             if hovering {
                 Button(action: onOpen) {
                     Image(systemName: "info.circle")

@@ -2,6 +2,12 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇮🇹 Italiano
 
+### 0.15.6 (25/12/2026) - Registro quando la connessione non riesce
+- Quando una connessione appena accesa (o riprovata) non riesce, si apre la finestra Connessioni sul suo registro,
+  con il motivo; gli errori che avvengono da soli (dopo una caduta, all'avvio) non aprono finestre
+- Nel pannello della barra di stato, le connessioni in errore o in attesa di riprovare hanno un pulsante che apre il registro
+- Un clic sulla notifica di una connessione fallita o caduta apre il suo registro
+
 ### 0.14.5 (20/12/2026) - Supporto per macOS 13 Ventura
 - Ora funziona su macOS 13 Ventura o successivo (prima richiedeva macOS 15 Sequoia)
 

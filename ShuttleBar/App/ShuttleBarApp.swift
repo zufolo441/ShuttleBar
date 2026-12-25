@@ -1,6 +1,7 @@
 import SwiftUI
 import AppKit
 import Combine
+import UserNotifications
 
 @main
 struct ShuttleBarApp: App {
@@ -46,6 +47,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     func applicationDidFinishLaunching(_ notification: Notification) {
         NSApp.setActivationPolicy(.accessory)
+
+        // Un clic su una notifica di errore apre il registro della connessione.
+        UNUserNotificationCenter.current().delegate = NotificationHandler.shared
 
         let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
         item.button?.image = StatusIcon.image(for: .idle)
@@ -122,8 +126,12 @@ final class WindowManager: NSObject, NSWindowDelegate {
     private var connectionsWindow: NSWindow?
     private var aboutWindow: NSWindow?
 
-    func showConnections(select id: UUID? = nil, createNew: Bool = false, general: Bool = false) {
+    /// Apre la finestra Connessioni; con `log` mostra il registro della connessione indicata.
+    func showConnections(select id: UUID? = nil, createNew: Bool = false, general: Bool = false, log: Bool = false) {
         let nav = ConnectionsNavigation.shared
+        if log || id != nil || createNew {
+            nav.detailTab = log ? .log : .configuration
+        }
         if createNew {
             nav.selection = .profile(ProfileStore.shared.addNew().id)
         } else if let id {
@@ -182,5 +190,22 @@ final class WindowManager: NSObject, NSWindowDelegate {
                 ProfileStore.shared.removeIncompleteNewProfiles()
             }
         }
+    }
+}
+
+/// Risposta ai clic sulle notifiche: apre il registro della connessione interessata.
+final class NotificationHandler: NSObject, UNUserNotificationCenterDelegate {
+    static let shared = NotificationHandler()
+    static let profileKey = "profile"
+
+    func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse,
+                                withCompletionHandler completionHandler: @escaping () -> Void) {
+        let value = response.notification.request.content.userInfo[Self.profileKey] as? String
+        if let id = value.flatMap(UUID.init(uuidString:)) {
+            DispatchQueue.main.async {
+                WindowManager.shared.showConnections(select: id, log: true)
+            }
+        }
+        completionHandler()
     }
 }

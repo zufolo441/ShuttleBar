@@ -2,6 +2,12 @@
 
 🇬🇧 English · [🇮🇹 Italiano](CHANGELOG.it.md)
 
+### 0.15.6 (2026-12-25) - Log when a connection fails
+- When a connection you have just turned on (or retried) fails, the Connections window opens on its log,
+  showing why; failures that happen on their own (after a drop, at startup) don't open windows
+- In the menu bar panel, connections in error or waiting to retry have a button that opens their log
+- Clicking a notification about a failed or dropped connection opens its log
+
 ### 0.14.5 (2026-12-20) - macOS 13 Ventura support
 - Now runs on macOS 13 Ventura or later (it required macOS 15 Sequoia)
 

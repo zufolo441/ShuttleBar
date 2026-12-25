@@ -31,6 +31,8 @@ final class TunnelSession: ObservableObject, Identifiable {
     @Published private(set) var log: [String] = []
     @Published private(set) var lastFailure: Failure?
 
+    /// L'utente ha appena acceso (o riprovato) il tunnel: se il tentativo non riesce, si apre il registro.
+    var openLogOnFailure = false
     /// Chiamato a ogni cambio di stato (aggiorna icona e notifiche).
     var onStateChange: ((TunnelSession, State, State) -> Void)?
     /// Dice se il Mac ha una rete (per spiegare le cadute dopo il risveglio o senza Wi-Fi).

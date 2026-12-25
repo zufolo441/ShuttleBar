@@ -994,6 +994,22 @@
         }
       }
     },
+    "Mostra il registro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Log"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostra il registro"
+          }
+        }
+      }
+    },
     "Nessun tunnel attivo": {
       "localizations": {
         "en": {

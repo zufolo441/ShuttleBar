@@ -74,6 +74,7 @@ final class TunnelManager: ObservableObject {
     }
 
     func setOn(_ on: Bool, for id: UUID) {
+        session(for: id).openLogOnFailure = on
         store.setDesired(on, for: id)
         if on { start(id) } else { session(for: id).stop() }
     }
@@ -96,6 +97,7 @@ final class TunnelManager: ObservableObject {
     func restartIfRunning(_ id: UUID) {
         guard isOn(id) else { return }
         let session = session(for: id)
+        session.openLogOnFailure = true
         if session.state.isActive {
             session.stop()
             DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { [weak self] in
@@ -229,17 +231,29 @@ final class TunnelManager: ObservableObject {
     private func sessionChanged(_ session: TunnelSession, from old: TunnelSession.State, to new: TunnelSession.State) {
         revision += 1
         recomputeOverallState()
+        switch new {
+        case .failed, .retrying:
+            // Il tentativo chiesto dall'utente non è riuscito: mostra subito il perché.
+            if session.openLogOnFailure {
+                session.openLogOnFailure = false
+                WindowManager.shared.showConnections(select: session.id, log: true)
+            }
+        case .connected, .stopped:
+            session.openLogOnFailure = false
+        case .starting:
+            break
+        }
         guard notificationsEnabled, let profile = store.profile(id: session.id) else { return }
         switch (old, new) {
         case (.connected, .retrying(_, _, let reason)):
             notify(String(localized: "Connessione persa: \(profile.displayName)"),
-                   String(localized: "\(reason) Nuovo tentativo a breve."))
+                   String(localized: "\(reason) Nuovo tentativo a breve."), profile: profile.id)
         case (_, .connected):
             if case .retrying = old {
-                notify(String(localized: "Riconnesso: \(profile.displayName)"), profile.routesSummary)
+                notify(String(localized: "Riconnesso: \(profile.displayName)"), profile.routesSummary, profile: profile.id)
             }
         case (_, .failed(let message)):
-            notify(String(localized: "Impossibile connettere \(profile.displayName)"), message)
+            notify(String(localized: "Impossibile connettere \(profile.displayName)"), message, profile: profile.id)
         default:
             break
         }
@@ -265,10 +279,11 @@ final class TunnelManager: ObservableObject {
         UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound]) { _, _ in }
     }
 
-    private func notify(_ title: String, _ body: String) {
+    private func notify(_ title: String, _ body: String, profile: UUID) {
         let content = UNMutableNotificationContent()
         content.title = title
         content.body = body
+        content.userInfo = [NotificationHandler.profileKey: profile.uuidString]
         let request = UNNotificationRequest(identifier: UUID().uuidString, content: content, trigger: nil)
         UNUserNotificationCenter.current().add(request)
     }

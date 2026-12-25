@@ -11,6 +11,14 @@ final class ConnectionsNavigation: ObservableObject {
     }
 
     @Published var selection: Item?
+
+    enum DetailTab: Hashable {
+        case configuration
+        case log
+    }
+
+    /// Scheda mostrata nel dettaglio di una connessione.
+    @Published var detailTab: DetailTab = .configuration
 }
 
 /// Finestra "Connessioni": elenco a sinistra, dettagli a destra.
@@ -136,22 +144,22 @@ private struct ProfileDetailView: View {
     @ObservedObject var session: TunnelSession
 
     @EnvironmentObject private var manager: TunnelManager
-    @State private var tab = 0
+    @ObservedObject private var nav = ConnectionsNavigation.shared
 
     var body: some View {
         VStack(spacing: 0) {
             statusHeader
             Divider()
-            Picker("", selection: $tab) {
-                Text("Configurazione").tag(0)
-                Text("Registro").tag(1)
+            Picker("", selection: $nav.detailTab) {
+                Text("Configurazione").tag(ConnectionsNavigation.DetailTab.configuration)
+                Text("Registro").tag(ConnectionsNavigation.DetailTab.log)
             }
             .pickerStyle(.segmented)
             .labelsHidden()
             .frame(width: 280)
             .padding(.vertical, 10)
 
-            if tab == 0 {
+            if nav.detailTab == .configuration {
                 ProfileEditor(profile: $profile)
             } else {
                 LogView(session: session)
