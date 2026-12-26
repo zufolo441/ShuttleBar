@@ -2,6 +2,14 @@
 
 [🇬🇧 English](CHANGELOG.md) · 🇮🇹 Italiano
 
+### 0.16.7 (25/12/2026) - Controllo del permesso affidabile, barra laterale su macOS 14
+- Dopo un aggiornamento di sshuttle il permesso di amministratore poteva sembrare valido mentre sudo chiedeva la password,
+  e le connessioni continuavano a fallire finché non si eliminava e ridava il permesso; ora ShuttleBar controlla
+  la regola esatta e ti chiede di rinnovarla
+- Su macOS 13–14 la barra laterale della finestra Connessioni poteva mostrare solo la prima lettera di ogni voce,
+  anche allargandola: fino a macOS 14 ora è disegnata senza l'elenco di sistema
+- Nuova voce "Comprami un caffè" nel menu Aiuto e nel menu ⋯ del pannello nella barra di stato, per sostenere lo sviluppo
+
 ### 0.15.6 (25/12/2026) - Registro quando la connessione non riesce
 - Quando una connessione appena accesa (o riprovata) non riesce, si apre la finestra Connessioni sul suo registro,
   con il motivo; gli errori che avvengono da soli (dopo una caduta, all'avvio) non aprono finestre

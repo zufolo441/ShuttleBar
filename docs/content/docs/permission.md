@@ -20,6 +20,8 @@ banner with a **Set Up…** button.
 
 The rule contains the exact path of the sshuttle version. After `brew upgrade sshuttle` ShuttleBar tells you that
 the permission **needs renewing**: click **Renew Permission…**.
+Up to version 0.15.6 this warning sometimes didn't appear and connections failed asking for the sudo password:
+since version 0.16.7 ShuttleBar checks for the exact rule and always notices.
 
 ## What exactly is installed
 

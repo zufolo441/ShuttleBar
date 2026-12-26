@@ -1,4 +1,5 @@
 import SwiftUI
+import UniformTypeIdentifiers
 
 /// Selezione nella finestra delle connessioni (condivisa, per aprirla su un elemento preciso).
 @MainActor
@@ -29,27 +30,7 @@ struct ConnectionsView: View {
 
     var body: some View {
         NavigationSplitView {
-            List(selection: $nav.selection) {
-                Section("Connessioni") {
-                    ForEach(store.profiles) { profile in
-                        SidebarRow(profile: profile, session: manager.session(for: profile.id))
-                            .tag(ConnectionsNavigation.Item.profile(profile.id))
-                            .contextMenu {
-                                Button("Duplica") {
-                                    if let copy = store.duplicate(id: profile.id) { nav.selection = .profile(copy.id) }
-                                }
-                                Divider()
-                                Button("Elimina", role: .destructive) { delete(profile.id) }
-                            }
-                    }
-                    .onMove { store.move(fromOffsets: $0, toOffset: $1) }
-                }
-                Section {
-                    Label("Impostazioni generali", systemImage: "gearshape")
-                        .tag(ConnectionsNavigation.Item.general)
-                }
-            }
-            .listStyle(.sidebar)
+            sidebarList
             .navigationSplitViewColumnWidth(min: 210, ideal: 240, max: 320)
             .safeAreaInset(edge: .bottom) {
                 HStack(spacing: 0) {
@@ -89,6 +70,41 @@ struct ConnectionsView: View {
         .frame(minWidth: 760, minHeight: 500)
     }
 
+    /// Elenco a sinistra. Su macOS 13–14 la List con stile barra laterale, in questa finestra creata a mano,
+    /// può misurare male i testi (tutto troncato alla prima lettera, anche allargando la colonna): lì si usa
+    /// una barra laterale disegnata senza List.
+    @ViewBuilder
+    private var sidebarList: some View {
+        if #available(macOS 15, *) {
+            List(selection: $nav.selection) {
+                Section("Connessioni") {
+                    ForEach(store.profiles) { profile in
+                        SidebarRow(profile: profile, session: manager.session(for: profile.id))
+                            .tag(ConnectionsNavigation.Item.profile(profile.id))
+                            .contextMenu { profileMenu(profile.id) }
+                    }
+                    .onMove { store.move(fromOffsets: $0, toOffset: $1) }
+                }
+                Section {
+                    Label("Impostazioni generali", systemImage: "gearshape")
+                        .tag(ConnectionsNavigation.Item.general)
+                }
+            }
+            .listStyle(.sidebar)
+        } else {
+            PlainSidebar(menu: { AnyView(profileMenu($0)) })
+        }
+    }
+
+    @ViewBuilder
+    private func profileMenu(_ id: UUID) -> some View {
+        Button("Duplica") {
+            if let copy = store.duplicate(id: id) { nav.selection = .profile(copy.id) }
+        }
+        Divider()
+        Button("Elimina", role: .destructive) { delete(id) }
+    }
+
     private var selectedProfileID: UUID? {
         if case .profile(let id) = nav.selection { return id }
         return nil
@@ -114,6 +130,83 @@ struct ConnectionsView: View {
         } else {
             nav.selection = .profile(store.profiles[min(index, store.profiles.count - 1)].id)
         }
+    }
+}
+
+/// Barra laterale senza List (macOS 13–14): stesse righe, selezione e riordino col trascinamento.
+private struct PlainSidebar: View {
+    let menu: (UUID) -> AnyView
+
+    @EnvironmentObject private var store: ProfileStore
+    @EnvironmentObject private var manager: TunnelManager
+    @ObservedObject private var nav = ConnectionsNavigation.shared
+    @State private var dragging: UUID?
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 2) {
+                Text("Connessioni")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(.secondary)
+                    .padding(.horizontal, 8)
+                    .padding(.bottom, 2)
+                ForEach(store.profiles) { profile in
+                    item(.profile(profile.id)) {
+                        SidebarRow(profile: profile, session: manager.session(for: profile.id))
+                    }
+                    .contextMenu { menu(profile.id) }
+                    .onDrag {
+                        dragging = profile.id
+                        return NSItemProvider(object: profile.id.uuidString as NSString)
+                    }
+                    .onDrop(of: [.text], delegate: ReorderDropDelegate(target: profile.id, store: store,
+                                                                       dragging: $dragging))
+                }
+                item(.general) {
+                    Label {
+                        Text("Impostazioni generali")
+                    } icon: {
+                        Image(systemName: "gearshape").foregroundStyle(Color.accentColor)
+                    }
+                }
+                .padding(.top, 12)
+            }
+            .padding(.horizontal, 10)
+            .padding(.vertical, 10)
+        }
+    }
+
+    private func item<Content: View>(_ tag: ConnectionsNavigation.Item,
+                                      @ViewBuilder content: () -> Content) -> some View {
+        content()
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, 8)
+            .padding(.vertical, 5)
+            .background(RoundedRectangle(cornerRadius: 6)
+                .fill(nav.selection == tag ? Color.accentColor.opacity(0.22) : Color.clear))
+            .contentShape(Rectangle())
+            .onTapGesture { nav.selection = tag }
+    }
+}
+
+/// Riordino delle connessioni trascinandole nella barra laterale senza List.
+private struct ReorderDropDelegate: DropDelegate {
+    let target: UUID
+    let store: ProfileStore
+    @Binding var dragging: UUID?
+
+    func dropEntered(info: DropInfo) {
+        guard let dragging, dragging != target,
+              let from = store.profiles.firstIndex(where: { $0.id == dragging }),
+              let to = store.profiles.firstIndex(where: { $0.id == target }) else { return }
+        withAnimation { store.move(fromOffsets: IndexSet(integer: from), toOffset: to > from ? to + 1 : to) }
+    }
+
+    func dropUpdated(info: DropInfo) -> DropProposal? { DropProposal(operation: .move) }
+
+    func performDrop(info: DropInfo) -> Bool {
+        dragging = nil
+        return true
     }
 }
 

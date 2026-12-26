@@ -192,7 +192,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 0.15.6;
+				MARKETING_VERSION = 0.16.7;
 				PRODUCT_BUNDLE_IDENTIFIER = eu.zacware.ShuttleBar;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -222,7 +222,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MARKETING_VERSION = 0.15.6;
+				MARKETING_VERSION = 0.16.7;
 				PRODUCT_BUNDLE_IDENTIFIER = eu.zacware.ShuttleBar;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;

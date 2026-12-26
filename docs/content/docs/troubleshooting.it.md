@@ -10,7 +10,7 @@ Ogni connessione ha una scheda **Registro** nella finestra **Connessioni**, con 
 **Copia registro** lo copia (per mandarlo a chi ti aiuta), **Svuota** lo cancella.
 Le password non compaiono mai nel registro.
 
-Non serve cercarlo: quando una connessione appena accesa (o riprovata) non riesce, la finestra si apre da sola
+Dalla versione 0.15.6 non serve cercarlo: quando una connessione appena accesa (o riprovata) non riesce, la finestra si apre da sola
 sul suo registro. Puoi aprirlo anche dal pannello, con il pulsante {{< icon "document-search" >}} accanto a una
 connessione in errore, oppure con un clic sulla notifica di una connessione fallita o caduta.
 

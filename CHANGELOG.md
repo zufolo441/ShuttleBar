@@ -2,6 +2,14 @@
 
 🇬🇧 English · [🇮🇹 Italiano](CHANGELOG.it.md)
 
+### 0.16.7 (2026-12-25) - Reliable permission check, sidebar on macOS 14
+- After an sshuttle update the administrator permission could look valid while sudo asked for a password,
+  so connections kept failing until the permission was removed and granted again; ShuttleBar now checks for
+  the exact rule and asks you to renew it
+- On macOS 13–14 the sidebar of the Connections window could show only the first letter of each item, even when
+  widened: up to macOS 14 it is now drawn without the system list
+- New "Buy Me a Coffee" item in the Help menu and in the ⋯ menu of the menu bar panel, to support development
+
 ### 0.15.6 (2026-12-25) - Log when a connection fails
 - When a connection you have just turned on (or retried) fails, the Connections window opens on its log,
   showing why; failures that happen on their own (after a drop, at startup) don't open windows

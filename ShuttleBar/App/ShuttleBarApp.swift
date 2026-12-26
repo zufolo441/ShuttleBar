@@ -32,6 +32,8 @@ struct ShuttleBarApp: App {
             CommandGroup(replacing: .help) {
                 Button("Guida di ShuttleBar") { NSWorkspace.shared.open(AppInfo.guideURL) }
                     .keyboardShortcut("?", modifiers: .command)
+                Divider()
+                Button("Comprami un caffè") { NSWorkspace.shared.open(AppInfo.coffeeURL) }
             }
         }
     }

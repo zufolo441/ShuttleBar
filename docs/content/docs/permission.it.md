@@ -20,6 +20,8 @@ un avviso arancione con il pulsante **Configura…**.
 
 La regola contiene il percorso esatto della versione di sshuttle. Dopo `brew upgrade sshuttle` ShuttleBar ti avvisa
 che il permesso **va rinnovato**: fai clic su **Rinnova permesso…**.
+Fino alla versione 0.15.6 l'avviso a volte non compariva e le connessioni fallivano chiedendo la password di sudo:
+dalla versione 0.16.7 ShuttleBar controlla la regola esatta e se ne accorge sempre.
 
 ## Cosa viene installato esattamente
 

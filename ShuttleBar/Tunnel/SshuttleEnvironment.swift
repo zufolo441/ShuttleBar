@@ -92,15 +92,27 @@ enum SshuttleEnvironment {
         guard let rule = generatedRule(sshuttle: sshuttle), let command = allowedCommand(in: rule) else {
             return .unknown
         }
-        // `sudo -n -l <comando>`: riesce senza password solo se una regola NOPASSWD lo permette.
-        let check = run("/usr/bin/sudo", ["-n", "-l"] + command + ["--firewall"])
-        if check.status == 0 { return .ready }
+        // `sudo -n -l <comando>` non basta: per un amministratore risponde "consentito" a qualunque comando
+        // (regola "(ALL) ALL"), anche se poi sudo chiede la password. Si cerca invece nell'elenco delle regole
+        // una riga NOPASSWD per esattamente questo comando.
+        let listing = run("/usr/bin/sudo", ["-n", "-l"])
+        if listing.status == 0, hasPasswordlessRule(for: command, in: listing.output) { return .ready }
         let installedBefore = UserDefaults.standard.string(forKey: installedRuleKey) != nil
-        if check.output.contains("password is required") {
-            return installedBefore ? .outdated : .missing
-        }
-        // Una regola NOPASSWD esiste (non chiede password) ma non copre questo comando.
         return installedBefore ? .outdated : .missing
+    }
+
+    /// Vero se l'output di `sudo -l` contiene una regola NOPASSWD per `command` seguito da qualunque argomento.
+    static func hasPasswordlessRule(for command: [String], in listing: String) -> Bool {
+        let wanted = (command + ["*"]).joined(separator: " ")
+        return listing.components(separatedBy: .newlines).contains { line in
+            guard let range = line.range(of: "NOPASSWD:") else { return false }
+            // sudo mostra "=" e ":" protetti da "\"; più comandi sulla stessa riga sono separati da ", ".
+            let commands = line[range.upperBound...]
+                .replacingOccurrences(of: "\\=", with: "=")
+                .replacingOccurrences(of: "\\:", with: ":")
+                .components(separatedBy: ", ")
+            return commands.contains { $0.trimmingCharacters(in: .whitespaces) == wanted }
+        }
     }
 
     enum InstallError: LocalizedError {

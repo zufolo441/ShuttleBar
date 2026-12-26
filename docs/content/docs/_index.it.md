@@ -8,6 +8,8 @@ ShuttleBar esegue [sshuttle](https://github.com/sshuttle/sshuttle) per te. sshut
 verso alcune reti (per esempio il `10.0.0.0/8` dell'ufficio) dentro una connessione SSH a un server di quelle reti:
 il Mac le raggiunge come se fosse lì, senza configurare una VPN. Basta un account SSH su quel server.
 
+Questa guida si riferisce alla versione **{{< app-version >}}**.
+
 {{< cards >}}
   {{< card link="installation" title="Installazione" icon="download" >}}
   {{< card link="permission" title="Permesso di amministratore" icon="shield-check" >}}

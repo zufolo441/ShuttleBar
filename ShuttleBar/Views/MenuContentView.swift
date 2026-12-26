@@ -134,6 +134,10 @@ struct MenuContentView: View {
                     onAction()
                     NSWorkspace.shared.open(AppInfo.guideURL)
                 }
+                Button("Comprami un caffè") {
+                    onAction()
+                    NSWorkspace.shared.open(AppInfo.coffeeURL)
+                }
                 Divider()
                 Button("Esci da ShuttleBar") { NSApp.terminate(nil) }
             } label: {

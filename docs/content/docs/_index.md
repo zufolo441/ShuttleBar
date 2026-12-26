@@ -8,6 +8,8 @@ ShuttleBar runs [sshuttle](https://github.com/sshuttle/sshuttle) for you. sshutt
 for some networks (for example your office's `10.0.0.0/8`) through an SSH connection to a server on those networks:
 your Mac reaches them as if it were there, without setting up a VPN. All you need is an SSH account on that server.
 
+This guide covers version **{{< app-version >}}**.
+
 {{< cards >}}
   {{< card link="installation" title="Installation" icon="download" >}}
   {{< card link="permission" title="Administrator permission" icon="shield-check" >}}

@@ -62,6 +62,8 @@ markup:
     noClasses: false
 
 params:
+  # Versione dell'app descritta dalla guida: aggiornala insieme a MARKETING_VERSION.
+  appVersion: "0.16.7"
   description: ShuttleBar – sshuttle tunnels from the macOS menu bar.
   navbar:
     displayTitle: true

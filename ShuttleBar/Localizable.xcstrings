@@ -354,6 +354,22 @@
         }
       }
     },
+    "Comprami un caffè": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buy Me a Coffee"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comprami un caffè"
+          }
+        }
+      }
+    },
     "Configura permesso…": {
       "localizations": {
         "en": {

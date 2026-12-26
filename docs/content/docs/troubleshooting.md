@@ -10,7 +10,7 @@ Every connection has a **Log** tab in the **Connections** window with the output
 **Copy Log** copies it (to send it to whoever helps you), **Clear** empties it.
 Passwords never appear in the log.
 
-You don't have to look for it: when a connection you have just turned on (or retried) fails, the window opens
+Since version 0.15.6 you don't have to look for it: when a connection you have just turned on (or retried) fails, the window opens
 on its log by itself. You can also open it from the panel, with the {{< icon "document-search" >}} button next to a
 connection in error, or by clicking the notification of a failed or dropped connection.
 
